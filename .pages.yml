@@ -5,12 +5,12 @@ media:
 
 content:
   - name: posts
-    label: Blog Posts
+    label: Writing Posts
     type: collection
     path: content/posts
     filename: "{fields.slug}.md"
     view:
-      fields: [title, date, author]
+      fields: [title, tag, date]
       default:
         sort: date
         order: desc
@@ -25,19 +25,24 @@ content:
         type: string
         required: true
 
+      - name: tag
+        label: Tag
+        type: select
+        required: true
+        options:
+          values:
+            - Short Story
+            - Poem
+            - Devotion
+            - For Children
+            - Prayer
+            - Vignette
+
       - name: date
         label: Publish Date
         type: date
 
-      - name: author
-        label: Author
-        type: string
-
-      - name: excerpt
-        label: Short Description
-        type: text
-
-      - name: cover
+      - name: image
         label: Featured Image
         type: image
 
