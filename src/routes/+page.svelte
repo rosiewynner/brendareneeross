@@ -2,8 +2,4 @@
 
 </script>
 
-<div>Hello</div>
-
-<style>
-
-</style>
+<h1>Hello</h1>
