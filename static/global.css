@@ -1,0 +1,80 @@
+html {
+    min-width: 1rem;
+
+    scroll-behavior: smooth;
+    scroll-padding-top: 10rem;
+
+    --header-height: 200px;
+    --header-width: 1280px;
+    --room-background: #02422E;
+
+    --color-green-darkest:#2D3C01;
+    --color-green-dark: #036245;
+    --color-green-medium: #6B8903;
+    --color-green-light: #DDFB74;
+
+    --color-brown-medium: #614A2C;
+    --color-brown-light:#B08756;
+
+    --accent-color-2: aliceblue;
+    --primary-accent-color: #424242;
+    --secondary-accent-color: #ffffff;
+
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+
+    height: 100%;
+    width: 100%;
+    margin: 0;
+}
+
+a {
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+button {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    color: var(--primary-accent-color);
+    font-size: 3rem;
+}
+
+h1, h2, h3, h4, h5 {
+    margin: 0;
+}
+
+h5 {
+  font-size: 0.8rem;
+}
+
+/* 1. Standard approach (Firefox and modern Chrome/Safari) */
+* {
+  scrollbar-width: thin; /* Makes scrollbar narrow */
+  scrollbar-color: #cbd5e1 transparent; /* Thumb color / Track background */
+}
+
+/* 2. WebKit approach (Chrome, Edge, Safari, Opera) */
+*::-webkit-scrollbar {
+  width: 8px; /* Thickness of the vertical scrollbar */
+  height: 8px; /* Thickness of the horizontal scrollbar */
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent; /* Makes the track invisible for a clean look */
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1; /* Subtle gray color for the draggable thumb */
+  border-radius: 10px; /* Fully rounds the edges of the thumb */
+  border: 2px solid transparent; /* Creates padding space around thumb */
+}
+
+/* Darkens the thumb slightly when hovered */
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8; 
+}
