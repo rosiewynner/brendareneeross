@@ -1,4 +1,3 @@
-
 media:
   input: static/uploads
   output: /uploads
@@ -8,7 +7,7 @@ content:
     label: Writing Posts
     type: collection
     path: content/posts
-    filename: "{fields.slug}.md"
+    filename: '{fields.slug}.md'
     view:
       fields: [title, tag, date]
       default:
@@ -29,14 +28,14 @@ content:
         label: Tag
         type: select
         required: true
-        options:
-          values:
-            - Short Story
-            - Poem
-            - Devotion
-            - For Children
-            - Prayer
-            - Vignette
+        multiple: true
+        values:
+          - Short Story
+          - Poem
+          - Devotion
+          - For Children
+          - Prayer
+          - Vignette
 
       - name: date
         label: Publish Date

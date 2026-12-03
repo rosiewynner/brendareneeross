@@ -1,18 +1,24 @@
 <script>
-  let { data } = $props();
+	import Card from '$lib/components/card.svelte';
+	let { data } = $props();
 </script>
 
 <h1>Writing</h1>
 
-{#each data.posts as post}
-  <article>
-    <h2>
-      <a href={`/writing/${post.slug}`}>
-        {post.title}
-      </a>
-    </h2>
+<div class="grid">
+	{#each data.posts as post}
+		<Card {...post} />
+	{/each}
+</div>
 
-    <p>{post.tag}</p>
-    <p>{post.date}</p>
-  </article>
-{/each}
+<style>
+	.grid {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+		padding: 40px;
+		align-items: center;
+		justify-content: center;
+		gap: 40px;
+	}
+</style>
