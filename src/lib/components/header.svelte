@@ -133,7 +133,7 @@
 		top: 0;
 		z-index: 100;
 		width: 100%;
-		background: rgba(255, 255, 255, 0.96);
+		background: var(--header-background-color);
 		backdrop-filter: blur(12px);
 		border-bottom: 1px solid #e9e5df;
 	}
@@ -236,11 +236,12 @@
 	/* Full-width expanding dropdown */
 	.dropdown-panel {
 		width: 100%;
-		background: rgba(255, 255, 255, 0.96);
+		background: var(--header-background-color);
 		backdrop-filter: blur(12px);
 		padding: 0 40px 28px;
 		box-sizing: border-box;
 		animation: dropdown-in 0.2s ease;
+		position: absolute;
 	}
 
 	.dropdown-inner {
@@ -294,7 +295,7 @@
 			left: 0;
 			right: 0;
 			display: none;
-			background: rgba(255, 255, 255, 0.98);
+			background: var(--header-background-color);
 			padding: 12px 22px;
 			border-bottom: 1px solid #e9e5df;
 		}

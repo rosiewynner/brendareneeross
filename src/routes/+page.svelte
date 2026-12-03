@@ -6,11 +6,11 @@
 	<div class="cover-img">
 		<h1 class="float-in">Welcome to my garden.</h1>
 		<!-- <Footsteps count={8} duration={0.5} gap={0.2} /> -->
-		<div class="hover-gif">
-			<a href="/writing" class="enter-button">Enter in.</a>
+		<a href="/writing" class="hover-gif">
+			<div class="enter-button">Enter in.</div>
 			<img class="still" src="/media/flower.png" alt="Flower" />
 			<img class="gif" src="/media/flower.gif" alt="Flower" />
-		</div>
+		</a>
 	</div>
 	<div class="section">
 		<div class="about">
@@ -24,7 +24,10 @@
 			</p>
 		</div>
 
-		<img class="headshot" src="/media/headshot.jpg" alt="Brenda Ross" />
+		<div class="headshot">
+			<img class="headshot-img" src="/media/headshot.jpg" alt="Brenda Ross" />
+			<img class="headshot-border" src="/media/border.webp" alt="Headshot border" />
+		</div>
 		<img class="cat" src="/media/cat1.webp" alt="Ralphie the cat" />
 	</div>
 	<div>
@@ -47,12 +50,15 @@
 		flex-direction: column;
 		align-items: center;
 		justify-content: center;
+		gap: 10px;
 	}
 
 	.hover-gif {
-		position: relative;
-		display: inline-block;
+		display: flex;
+		flex-direction: column;
 		height: 80px;
+		text-decoration: none;
+		font-weight: bold;
 	}
 
 	.hover-gif img {
@@ -77,6 +83,17 @@
 
 	.hover-gif:hover .still {
 		display: none;
+	}
+
+	.enter-button {
+		color: var(--primary-accent-color);
+		padding: 10px;
+		border: var(--primary-accent-color) 1px solid;
+	}
+
+	.hover-gif:hover .enter-button {
+		background-color: var(--primary-accent-color);
+		color: var(--secondary-accent-color);
 	}
 
 	.section {
@@ -120,15 +137,30 @@
 		position: absolute;
 		z-index: 2;
 
+		top: 5%;
+		right: 2%;
+
+		object-position: right top;
+		display: grid;
+		place-items: center;
+		width: 450px;
+		height: 450px;
+	}
+
+	.headshot-img {
+		border-radius: 50%;
 		width: 300px;
 		height: 300px;
-
-		top: 5%;
-		right: 10%;
-
-		border-radius: 50%;
 		object-fit: cover;
-		object-position: right top;
+		grid-area: 1 / 1;
+		max-width: 100%;
+	}
+
+	.headshot-border {
+		object-fit: cover;
+		grid-area: 1 / 1;
+		width: 450px;
+		height: 450px;
 	}
 
 	.cat {
@@ -158,18 +190,6 @@
 		100% {
 			opacity: 1;
 			transform: translateY(0); /* Ends at natural position */
-		}
-	}
-
-	.enter-button {
-		text-decoration: none;
-		color: var(--primary-accent-color);
-		border-color: var(--primary-accent-color);
-		padding: 10px;
-
-		&:hover {
-			background-color: var(--primary-accent-color);
-			color: var(--secondary-accent-color);
 		}
 	}
 </style>
