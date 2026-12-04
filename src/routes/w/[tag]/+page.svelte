@@ -3,7 +3,7 @@
 	let { data } = $props();
 </script>
 
-<h1>{data.pageTitle}</h1>
+<h1 class="page-title">{data.pageTitle}</h1>
 
 <div class="grid">
 	{#each data.posts as post}
@@ -12,6 +12,9 @@
 </div>
 
 <style>
+	.page-title {
+		padding-top: 40px;
+	}
 	.grid {
 		display: flex;
 		flex-direction: row;

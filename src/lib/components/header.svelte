@@ -88,9 +88,9 @@
 							>
 								{link.label}
 								{#if dropdownOpen}
-									<img src="media/chevron-up.svg" alt="" class="dropdown-arrow" />
+									<img src="/media/chevron-up.svg" alt="" class="dropdown-arrow" />
 								{:else}
-									<img src="media/chevron-down.svg" alt="" class="dropdown-arrow" />
+									<img src="/media/chevron-down.svg" alt="" class="dropdown-arrow" />
 								{/if}
 							</button>
 						</div>

@@ -3,7 +3,7 @@ title: The Shoulds Came To Visit
 slug: the-shoulds-came-to-visit
 tags: [Poem]
 date: 2026-03-14
-image: uploads/IMG_3446.heic
+image: uploads/IMG_3446.jpg
 ---
 
 <p class="font_7">The Shoulds came to visit</p>
