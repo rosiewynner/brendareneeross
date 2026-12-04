@@ -31,7 +31,7 @@
 	</a>
 </div>
 <div class="footnote">
-	<h5>Brenda Renee Ross</h5>
+	<h5>Brenda Renee Ross ©️ | All Rights Reserved</h5>
 	<h5>Site by Rosie Ross</h5>
 </div>
 

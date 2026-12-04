@@ -1,8 +1,8 @@
 <script>
-	const { title, tags, date, image, slug } = $props();
+	const { title, tags, date, image, slug, prefix = 'writing' } = $props();
 </script>
 
-<a class="container" href={`/writing/${slug}`}>
+<a class="container" href={`/${prefix}/${slug}`}>
 	<img src={`/${image}`} class="image" />
 	<div>
 		<h2>{title}</h2>

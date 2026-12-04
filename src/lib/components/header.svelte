@@ -23,6 +23,7 @@
 			]
 		},
 		{ label: 'Photography', href: '/photography' },
+		{ label: 'Blog', href: '/blog' },
 		{ label: 'Contact', href: '/#contact' }
 	];
 

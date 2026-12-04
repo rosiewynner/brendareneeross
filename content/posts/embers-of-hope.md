@@ -1,7 +1,7 @@
 ---
 title: Embers of Hope
 slug: embers-of-hope
-tags: [Poem]
+tags: [Poem, Blog]
 date: 2026-10-21
 image: uploads/IMG_5805.jpg
 ---
