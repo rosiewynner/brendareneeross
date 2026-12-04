@@ -30,12 +30,13 @@ content:
         required: true
         multiple: true
         values:
-          - Short Story
-          - Poem
-          - Devotion
-          - For Children
-          - Prayer
-          - Vignette
+          - { value: short-story, label: Short Story }
+          - { value: poem, label: Poem }
+          - { value: devotion, label: Devotion }
+          - { value: for-children, label: For Children }
+          - { value: prayer, label: Prayer }
+          - { value: vignette, label: Vignette }
+          - { value: blog, label: Blog }
 
       - name: date
         label: Publish Date
