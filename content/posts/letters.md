@@ -3,7 +3,7 @@ title: Letters
 slug: letters
 tags: [Poem]
 date: 2013-02-14
-image: uploads/Ada%20Thompson%20nee%20Elliott(1929).jpeg
+image: uploads/AdaThompson.webp
 ---
 
 <p class="font_8">Letters found in a box</p>

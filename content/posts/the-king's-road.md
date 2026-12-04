@@ -3,7 +3,7 @@ title: The King's Road
 slug: the-king's-road
 tags: [Short Story]
 date: 2026-07-17
-image: uploads/IMG_5407.jpg
+image: uploads/IMG_5407.webp
 ---
 
 <p class="font_8"><br></p>

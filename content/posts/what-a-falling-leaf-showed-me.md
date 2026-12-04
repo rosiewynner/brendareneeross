@@ -4,7 +4,7 @@ slug: what-a-falling-leaf-showed-me
 tags:
   - Blog
 date: 2026-10-28
-image: uploads/IMG_5882.jpg
+image: uploads/IMG_5882.webp
 ---
 
 Fall has arrived in upstate New York. Blue skies stretch unbroken into the horizon. Gold-, crimson-, and orange-clad branches sway in cool breezes. On a recent walk, a single falling leaf captured my attention. I watched it tumble and swirl till it slowed into a rocking motion before coming to rest on the path. During its singular descent, it seemed to call out: “Look at me, look at me!” For one breathtaking moment, it had been seen. 

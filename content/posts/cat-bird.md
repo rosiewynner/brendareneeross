@@ -3,7 +3,7 @@ title: Cat Bird
 slug: cat-bird
 tags: [Poem, For Children]
 date: 2008-06-13
-image: uploads/IMG_2675.jpg
+image: uploads/IMG_2675.webp
 ---
 
 <p class="font_8"><br></p>

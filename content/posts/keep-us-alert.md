@@ -3,7 +3,7 @@ title: Keep Us Alert
 slug: keep-us-alert
 tags: [Poem]
 date: 2026-03-03
-image: uploads/Ruby%20and%20Charlie.jpg
+image: uploads/Ruby%20and%20Charlie.webp
 ---
 
 <p class="font_8"><br></p>

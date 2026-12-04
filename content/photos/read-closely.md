@@ -2,6 +2,6 @@
 title: Read Closely
 slug: read-closely
 date: 2023-09-03
-image: uploads/IMG_4663.jpg
+image: uploads/IMG_4663.webp
 location: Ithaca, NY
 ---

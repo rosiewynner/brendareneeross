@@ -3,7 +3,7 @@ title: My One True Purpose
 slug: my-one-true-purpose
 tags: [Prayer]
 date: 2019-09-16
-image: uploads/IMG_3690.jpg
+image: uploads/IMG_3690.webp
 ---
 
 <p class="font_8">Oh Lord of Heaven, my hope and stay</p>

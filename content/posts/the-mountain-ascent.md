@@ -3,7 +3,7 @@ title: The Mountain Ascent
 slug: the-mountain-ascent
 tags: [Short Story]
 date: 2026-07-19
-image: uploads/IMG_0538.png
+image: uploads/IMG_0538.webp
 ---
 
 <p class="font_8"><br></p>

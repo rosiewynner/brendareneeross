@@ -3,7 +3,7 @@ title: Into The Blue Expanse
 slug: into-the-blue-expanse
 tags: [Devotion]
 date: 2026-04-25
-image: uploads/IMG_8984.JPG
+image: uploads/IMG_8984.webp
 ---
 
 <p class="font_8">I heard the preachers and teachers. I read the words, “We are vessels for God to fill.” I yearned for this filling, but I thought I had to perform, dot my i's, and cross my t's, do the hard work of preparing the way. When would I ever get ready for such an awesome thing? I put demands on myself that grew harsher, inadvertently casting my lot with my enemy. “Why can’t you?” “When will you ever?” My way was hopeless.</p>

@@ -3,7 +3,7 @@ title: The River
 slug: the-river
 tags: [Vignette]
 date: 2008-02-11
-image: uploads/IMG_8089.JPG
+image: uploads/IMG_8089.webp
 ---
 
 <p class="font_8">The river's voice is calm but no less strong. Her fragrance on this humid summer night is sweet. The full moon adorns her with shimmering jewels. She caresses the shore as she dances to the rhythm of frog percussion sections and criket virtuosos.</p>

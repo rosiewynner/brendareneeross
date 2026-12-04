@@ -3,7 +3,7 @@ title: Old Man
 slug: old-man
 tags: [Vignette]
 date: 2019-09-13
-image: uploads/Great-Grandpa-Brutus-Thompson.jpg
+image: uploads/Great-Grandpa-Brutus-Thompson.webp
 ---
 
 <p class="font_8">One day an old man came into the store where I work. From my register, I watched him shuffle down the long aisle. There is one of those bubble-shaped mirrors mounted in the back of the store, and I watched as he stopped in the toy aisle.</p>

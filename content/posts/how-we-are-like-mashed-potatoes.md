@@ -3,7 +3,7 @@ title: How We are Like Mashed Potatoes
 slug: how-we-are-like-mashed-potatoes
 tags: [Devotion]
 date: 2026-03-16
-image: uploads/IMG_8461.jpeg
+image: uploads/IMG_8461.webp
 ---
 
 <p class="font_8">Think about this. You must scrub, peel, chop, boil, and mash a potato before you can enjoy the yummy dish that bears that name.&nbsp;If you want more than a mouthful, you need to repeat these steps many times over.</p>

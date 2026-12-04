@@ -3,7 +3,7 @@ title: Family Portrait
 slug: family-portrait
 tags: [Poem]
 date: 2008-02-14
-image: uploads/Aunt_irene.jpg
+image: uploads/Aunt_irene.webp
 ---
 
 <p class="font_8">Grave Faces</p>

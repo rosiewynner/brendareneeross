@@ -3,7 +3,7 @@ title: The Impotence of Fear
 slug: the-impotence-of-fear
 tags: [Short Story]
 date: 2026-11-07
-image: uploads/IMG_8089.JPG
+image: uploads/IMG_8089.webp
 ---
 
 <p class="font_8">Jesus waited on the other side of an open door. I ventured one foot across, but my other leg wouldn’t budge, gripped by jaws – fierce and menacing. A lion? Did I dare look?</p>

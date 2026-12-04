@@ -3,7 +3,7 @@ title: I Want To Be Like Jesus
 slug: i-want-to-be-like-jesus
 tags: [Poem]
 date: 2026-10-02
-image: uploads/IMG_5648.jpg
+image: uploads/IMG_5648.webp
 ---
 
 <p class="font_8">I want to be like Jesus</p>

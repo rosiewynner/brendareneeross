@@ -3,7 +3,7 @@ title: Picking Tomatoes For Grandpa
 slug: picking-tomatoes-for-grandpa
 tags: [Poem, For Children]
 date: 2015-04-10
-image: uploads/IMG_7168.jpg
+image: uploads/IMG_7168.webp
 ---
 
 <p class="font_8">Setting sun</p>

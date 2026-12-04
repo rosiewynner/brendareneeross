@@ -3,7 +3,7 @@ title: I Lost
 slug: i-lost
 tags: [Poem]
 date: 2008-02-27
-image: uploads/IMG_4497.JPG
+image: uploads/IMG_4497.webp
 ---
 
 <p class="font_8">What time shall we go? When do we start?</p>

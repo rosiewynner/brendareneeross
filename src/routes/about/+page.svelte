@@ -1,5 +1,5 @@
 <div class="about">
-	<img src="/uploads/IMG_5725.jpg" class="background" />
+	<img src="/uploads/IMG_5725.webp" class="background" />
 	<img src="/media/steam.gif" class="steam" />
 	<h3 class="description">
 		Hi. I'm Brenda.
