@@ -27,16 +27,16 @@ content:
       - name: tags
         label: Tags
         type: select
-        required: true
-        multiple: true
-        values:
-          - { value: short-story, label: Short Story }
-          - { value: poem, label: Poem }
-          - { value: devotion, label: Devotion }
-          - { value: for-children, label: For Children }
-          - { value: prayer, label: Prayer }
-          - { value: vignette, label: Vignette }
-          - { value: blog, label: Blog }
+        options:
+          multiple: true
+          values:
+            - { value: short-story, label: Short Story }
+            - { value: poem, label: Poem }
+            - { value: devotion, label: Devotion }
+            - { value: for-children, label: For Children }
+            - { value: prayer, label: Prayer }
+            - { value: vignette, label: Vignette }
+            - { value: blog, label: Blog }
 
       - name: date
         label: Publish Date
