@@ -49,7 +49,6 @@ content:
         label: Content
         type: rich-text
 
-content:
   - name: photos
     label: Photo Gallery
     type: collection
