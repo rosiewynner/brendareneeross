@@ -1,7 +1,7 @@
 ---
 title: I Lost
 slug: i-lost
-tag: [Poem]
+tags: [Poem]
 date: 2008-02-27
 image: uploads/IMG_4497.JPG
 ---

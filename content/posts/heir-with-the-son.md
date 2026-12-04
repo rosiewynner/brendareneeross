@@ -1,7 +1,7 @@
 ---
 title: Heir with the Son
 slug: heir-with-the-son
-tag: [Poem]
+tags: [Poem]
 date: 2023-12-25
 image: uploads/Grandpa%20Norman%20Thompson%20as%20a%20boy.jpg
 ---

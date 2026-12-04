@@ -1,7 +1,7 @@
 ---
 title: I Want To Be Like Jesus
 slug: i-want-to-be-like-jesus
-tag: [Poem]
+tags: [Poem]
 date: 2026-10-02
 image: uploads/IMG_5648.jpg
 ---

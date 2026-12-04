@@ -1,7 +1,7 @@
 ---
 title: How We are Like Mashed Potatoes
 slug: how-we-are-like-mashed-potatoes
-tag: [Devotion]
+tags: [Devotion]
 date: 2026-03-16
 image: uploads/IMG_8461.jpeg
 ---

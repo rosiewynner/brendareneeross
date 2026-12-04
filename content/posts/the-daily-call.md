@@ -1,7 +1,7 @@
 ---
 title: The Daily Call
 slug: the-daily-call
-tag: [Poem]
+tags: [Poem]
 date: 2020-09-22
 image: uploads/IMG_3659.jpg
 ---

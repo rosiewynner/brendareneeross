@@ -1,7 +1,7 @@
 ---
 title: Keep Us Alert
 slug: keep-us-alert
-tag: [Poem]
+tags: [Poem]
 date: 2026-03-03
 image: uploads/Ruby%20and%20Charlie.jpg
 ---

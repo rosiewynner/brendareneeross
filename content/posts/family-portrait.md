@@ -1,7 +1,7 @@
 ---
 title: Family Portrait
 slug: family-portrait
-tag: [Poem]
+tags: [Poem]
 date: 2008-02-14
 image: uploads/Aunt_irene.jpg
 ---

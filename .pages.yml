@@ -24,8 +24,8 @@ content:
         type: string
         required: true
 
-      - name: tag
-        label: Tag
+      - name: tags
+        label: Tags
         type: select
         required: true
         multiple: true

@@ -1,7 +1,7 @@
 ---
 title: The Two Princes
 slug: the-two-princes
-tag: [For Children]
+tags: [For Children]
 date: 2020-10-29
 image: uploads/IMG_5440.png
 ---

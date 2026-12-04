@@ -5,6 +5,20 @@
 
 <h1>{data.pageTitle}</h1>
 
-{#each data.posts as post}
-	<Card {...post} />
-{/each}
+<div class="grid">
+	{#each data.posts as post}
+		<Card {...post} />
+	{/each}
+</div>
+
+<style>
+	.grid {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+		padding: 40px;
+		align-items: center;
+		justify-content: center;
+		gap: 40px;
+	}
+</style>

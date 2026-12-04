@@ -1,7 +1,7 @@
 ---
 title: The Impotence of Fear
 slug: the-impotence-of-fear
-tag: [Short Story]
+tags: [Short Story]
 date: 2026-11-07
 image: uploads/IMG_2053.heic
 ---

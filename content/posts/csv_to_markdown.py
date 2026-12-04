@@ -35,7 +35,7 @@ def csv_to_markdown(csv_path):
             content = f'''---
 title: {project_name}
 slug: {slug}
-tag: {tags}
+tags: {tags}
 date: {date}
 image: {image}
 ---

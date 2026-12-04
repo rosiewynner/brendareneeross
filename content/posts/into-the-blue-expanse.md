@@ -1,7 +1,7 @@
 ---
 title: Into The Blue Expanse
 slug: into-the-blue-expanse
-tag: [Devotion]
+tags: [Devotion]
 date: 2026-04-25
 image: uploads/IMG_8984.JPG
 ---

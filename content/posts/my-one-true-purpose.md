@@ -1,7 +1,7 @@
 ---
 title: My One True Purpose
 slug: my-one-true-purpose
-tag: [Prayer]
+tags: [Prayer]
 date: 2019-09-16
 image: uploads/IMG_3690.jpg
 ---

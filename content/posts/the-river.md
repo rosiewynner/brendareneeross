@@ -1,7 +1,7 @@
 ---
 title: The River
 slug: the-river
-tag: [Vignette]
+tags: [Vignette]
 date: 2008-02-11
 image: uploads/IMG_8089.JPG
 ---

@@ -1,14 +1,32 @@
 <script>
 	let { data } = $props();
+	let { title, tag, date, html, image } = data.post;
 </script>
 
-<article>
-	<h1>{data.post.title}</h1>
+<img src={`/${image}`} class="image" />
 
-	<p>{data.post.tag}</p>
-	<p>{data.post.date}</p>
+<article class="article">
+	<h1>{title}</h1>
+
+	<p>{tag}</p>
+	<p>{new Date(date).toLocaleDateString()}</p>
 
 	<div class="post-content">
-		{@html data.post.html}
+		{@html html}
 	</div>
 </article>
+
+<style>
+	.image {
+		width: 100%;
+		height: 300px;
+		object-fit: cover;
+	}
+
+	.article {
+		padding-top: 40px;
+		padding-left: 10%;
+		padding-right: 10%;
+		padding-bottom: 100px;
+	}
+</style>

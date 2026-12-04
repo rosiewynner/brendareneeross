@@ -1,7 +1,7 @@
 ---
 title: Dad and I Fish On
 slug: dad-and-i-fish-on
-tag: [Poem]
+tags: [Poem]
 date: 2020-02-21
 image: uploads/IMG_5490.jpg
 ---

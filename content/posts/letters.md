@@ -1,7 +1,7 @@
 ---
 title: Letters
 slug: letters
-tag: [Poem]
+tags: [Poem]
 date: 2013-02-14
 image: uploads/Ada%20Thompson%20nee%20Elliott(1929).jpeg
 ---

@@ -1,7 +1,7 @@
 ---
 title: Old Man
 slug: old-man
-tag: [Vignette]
+tags: [Vignette]
 date: 2019-09-13
 image: uploads/Great-Grandpa-Brutus-Thompson.jpg
 ---

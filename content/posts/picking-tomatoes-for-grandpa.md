@@ -1,7 +1,7 @@
 ---
 title: Picking Tomatoes For Grandpa
 slug: picking-tomatoes-for-grandpa
-tag: [Poem, For Children]
+tags: [Poem, For Children]
 date: 2015-04-10
 image: uploads/IMG_7168.jpg
 ---

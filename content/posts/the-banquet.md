@@ -1,7 +1,7 @@
 ---
 title: The Banquet
 slug: the-banquet
-tag: [Short Story]
+tags: [Short Story]
 date: 2026-07-23
 image: uploads/IMG_5661%5B1%5D.jpg
 ---
