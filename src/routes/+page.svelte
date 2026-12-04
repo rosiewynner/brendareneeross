@@ -25,12 +25,12 @@
 		</div>
 
 		<div class="headshot">
+			<img class="headshot-border" src="/media/border.gif" alt="Headshot border" />
 			<img class="headshot-img" src="/media/headshot.jpg" alt="Brenda Ross" />
-			<img class="headshot-border" src="/media/border.webp" alt="Headshot border" />
 		</div>
 		<img class="cat" src="/media/cat1.webp" alt="Ralphie the cat" />
 	</div>
-	<div>
+	<div id="contact">
 		<Newsletter />
 	</div>
 </div>

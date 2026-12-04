@@ -23,7 +23,7 @@
 			]
 		},
 		{ label: 'Photography', href: '/photography' },
-		{ label: 'Contact', href: '/contact' }
+		{ label: 'Contact', href: '/#contact' }
 	];
 
 	function isActive(href) {
