@@ -1,0 +1,53 @@
+
+import csv
+import os
+import re
+import sys
+
+def csv_to_markdown(csv_path):
+    output_dir = os.path.dirname(os.path.abspath(csv_path))
+
+    with open(csv_path, mode="r", encoding="utf-8-sig", newline="") as csv_file:
+        reader = csv.DictReader(csv_file)
+
+        for row in reader:
+            project_name = row.get("Title", "").strip()
+
+            if not project_name:
+                print("Skipping row with no Project Name")
+                continue
+
+            # Create filename and slug
+            slug = re.sub(r'\s+', '-', project_name).lower()
+            filename = f"{slug}.md"
+            output_path = os.path.join(output_dir, filename)
+
+  
+            # Get frontmatter values
+            date = row.get("Date", "").strip()
+            image = row.get("Image", "").strip()
+            location = row.get("Location", "").strip()
+            # Build Markdown content
+            content = f'''---
+title: {project_name}
+slug: {slug}
+date: {date}
+image: {image}
+location: {location}
+---
+
+'''
+
+            # Write Markdown file
+            with open(output_path, mode="w", encoding="utf-8") as md_file:
+                md_file.write(content)
+
+            print(f"Created: {filename}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print("Usage: python csv_to_markdown.py <csv_file>")
+        sys.exit(1)
+
+    csv_to_markdown(sys.argv[1])
