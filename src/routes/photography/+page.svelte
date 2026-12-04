@@ -8,54 +8,57 @@
 	}
 </script>
 
-<h1 class="page-title">Photos</h1>
-<img class="border_item" src="/media/heart.png" />
-<img class="border_item_2" src="/media/stars.png" />
-<img class="border_item_3" src="/media/yellow-flower.png" />
-<img class="border_item_4" src="/media/blue-flower.png" />
-<img class="border_item_5" src="/media/doodle.png" />
-<img class="border_item_6" src="/media/heart.png" />
-<img class="border_item_8" src="/media/stars.png" />
-<img class="border_item_7" src="/media/yellow-flower.png" />
-<img class="border_item_9" src="/media/blue-flower.png" />
+<div class="page-container">
+	<h1 class="page-title">Photos</h1>
+	<div class="sidebar left"></div>
+	<div class="sidebar right"></div>
 
-<div class="grid">
-	{#each data.photos as photo, i}
-		{#if (i + 1) % 6 === 0}
-			<div
-				class="item-container"
-				style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
-			>
-				<img class="item-left-border" src="/media/scrapbook.png" />
-				<img class="item" src={`/${photo.image}`} />
-			</div>
-		{:else if (i + 1) % 4 === 0}
-			<div
-				class="item-container"
-				style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
-			>
-				<img class="item-left-border" src="/media/scrapbook2.png" />
-				<img class="item" src={`/${photo.image}`} />
-			</div>
-		{:else if (i + 1) % 2 === 0}
-			<div
-				class="item-container"
-				style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
-			>
-				<img class="item-left-border" src="/media/scrapbook3.png" />
-				<img class="item" src={`/${photo.image}`} />
-			</div>
-		{:else}
-			<img
-				class="item"
-				src={`/${photo.image}`}
-				style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
-			/>
-		{/if}
-	{/each}
+	<div class="grid">
+		{#each data.photos as photo, i}
+			{#if (i + 1) % 6 === 0}
+				<div
+					class="item-container"
+					style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
+				>
+					<img class="item-left-border" src="/media/scrapbook.png" />
+					<img class="item" src={`/${photo.image}`} />
+				</div>
+			{:else if (i + 1) % 4 === 0}
+				<div
+					class="item-container"
+					style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
+				>
+					<img class="item-left-border" src="/media/scrapbook2.png" />
+					<img class="item" src={`/${photo.image}`} />
+				</div>
+			{:else if (i + 1) % 2 === 0}
+				<div
+					class="item-container"
+					style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
+				>
+					<img class="item-left-border" src="/media/scrapbook3.png" />
+					<img class="item" src={`/${photo.image}`} />
+				</div>
+			{:else}
+				<img
+					class="item"
+					src={`/${photo.image}`}
+					style={`--rotate: ${getRandomInt(-5, 5)}deg; --move-x: ${getRandomInt(-5, 5)}px; --move-y: ${getRandomInt(-5, 5)}px;`}
+				/>
+			{/if}
+		{/each}
+	</div>
 </div>
 
 <style>
+	.page-container {
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		min-height: 100vh;
+		position: relative;
+	}
+
 	.page-title {
 		padding-top: 40px;
 	}
@@ -171,5 +174,23 @@
 		top: 1400px;
 		left: 80px;
 		width: 80px;
+	}
+
+	.sidebar {
+		position: absolute;
+		width: 100px;
+		top: 100px;
+		bottom: 100px;
+		background-repeat: repeat-y;
+		background-position: top left;
+	}
+
+	.left {
+		left: 50px;
+		background-image: url('/media/sidebar.png');
+	}
+	.right {
+		right: 50px;
+		background-image: url('/media/sidebar-right.png');
 	}
 </style>
