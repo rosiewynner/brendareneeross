@@ -18,7 +18,7 @@
 				{ label: 'Poems', href: '/w/poems' },
 				{ label: 'Devotion', href: '/w/devotions' },
 				{ label: 'For Children', href: '/w/for-children' },
-				{ label: 'Prayers', href: 'w/prayers' },
+				{ label: 'Prayers', href: '/w/prayers' },
 				{ label: 'Vignette', href: '/w/vignettes' }
 			]
 		},
